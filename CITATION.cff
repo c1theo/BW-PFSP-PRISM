@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use BW-PFSP-PRISM or its verified Taillard PFSP certificates, please cite this software."
+title: "BW-PFSP-PRISM: Clean-Room Native C++20/OpenMP Exact Critical-Path-Pruned Taillard Acceleration, Variable Block-Insertion, and Surgical Memetic Path-Relinking on All 120 Official Taillard (1993) PFSP Benchmarks"
+authors:
+  - family-names: "Coleman"
+    given-names: "Theo"
+    affiliation: "BespokeWorks AI Ltd (https://bespokeworks.ai)"
+date-released: "2026-12-26"
+license: "MIT"
+url: "https://github.com/c1theo/BW-PFSP-PRISM"
